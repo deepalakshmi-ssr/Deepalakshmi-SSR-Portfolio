@@ -11,17 +11,19 @@ const nameWords = profile.fullName.toUpperCase().split(" ");
 
 export function IntroSplash() {
   const prefersReducedMotion = useReducedMotion();
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(true);
 
   useEffect(() => {
-    if (!window.sessionStorage.getItem(STORAGE_KEY)) {
-      setVisible(true);
-      document.body.style.overflow = "hidden";
-    }
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, []);
+  if (window.sessionStorage.getItem(STORAGE_KEY)) {
+    setVisible(false);
+  } else {
+    document.body.style.overflow = "hidden";
+  }
+
+  return () => {
+    document.body.style.overflow = "";
+  };
+}, []);
 
   const dismiss = () => {
     window.sessionStorage.setItem(STORAGE_KEY, "1");
