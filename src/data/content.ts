@@ -6,7 +6,7 @@ export const images = {
 };
 
 export const videos = {
-  intro: "/bg-luminous-lines.mp4",
+  intro: "/intro-avatar.mp4",
   project: "/bg-coding.mp4",
   contact: "/bg-world-map.mp4",
 };

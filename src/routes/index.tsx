@@ -139,11 +139,8 @@ function Index() {
       {/* ---------- Cinematic statement band ---------- */}
       <section className="relative">
         <div className="relative flex min-h-[22rem] items-center justify-center overflow-hidden sm:min-h-[26rem]">
-          <VideoBackground
-            src={videos.intro}
-            poster={images.mova}
-            overlayClassName="bg-[radial-gradient(ellipse_at_center,rgba(13,20,48,0.55),rgba(13,20,48,0.88))]"
-          />
+          <div className="absolute inset-0 bg-gradient-to-br from-[#0d1733] via-[#172554] to-[#0d1733]" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(99,102,241,0.18),transparent_65%)]" />
           <div className="relative z-10 mx-auto max-w-3xl px-5 py-16 text-center sm:px-8">
             <motion.p
               initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 20 }}
